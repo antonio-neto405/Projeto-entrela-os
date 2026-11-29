@@ -1,28 +1,22 @@
-ENTRELAÇOS 5.0 — SITE COMPLETO PARA VS CODE
+ENTRELAÇOS — PORTFÓLIO ACADÊMICO
+IFRN — Campus Canguaretama | Edição 2026
 
-O QUE HÁ NESTA PASTA
-- index.html: estrutura e textos de todo o site.
-- styles.css: cores, estilos e layout responsivo.
-- script.js: filtros, entrevistas, janelas e galeria.
-- assets/logo-entrelacos.png: marca Entrelaços.
-- assets/favicon.png: ícone da aba.
-- assets/logo-ifrn-alternativa.svg: alternativa local simplificada se a imagem oficial não carregar.
+VERSÃO COM TEMA PREMIUM NOTURNO
+Paleta: preto, roxo profundo e dourado.
 
-COMO USAR
-1. Extraia o ZIP no seu computador.
-2. Abra o Visual Studio Code.
-3. Clique em Arquivo > Abrir Pasta e selecione entrelacos-ifrn-v5.
-4. Abra index.html e use Open with Live Server. Ou dê dois cliques em index.html.
+ARQUIVOS
+- index.html: estrutura e conteúdo do site.
+- styles.css: identidade visual, responsividade e tema premium.
+- script.js: filtros, modais, entrevistas e interações.
+- assets/: logotipo e favicon.
 
-A MARCA DO IFRN
-A imagem institucional usada no site é carregada de:
-https://portal.ifrn.edu.br/media/images/35807_Campus_Canguaretama_convida_para_reuniao.width-500.png
-A página com downloads oficiais da marca é:
-https://portal.ifrn.edu.br/institucional/comunicacao/identidade-visual/logotipo/
-O arquivo SVG da pasta assets é uma alternativa visual simplificada para situações offline; não substitui a arte oficial.
+COMO EXECUTAR
+1. Extraia a pasta do projeto.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o arquivo index.html com a extensão Live Server.
 
-OBSERVAÇÃO
-Este é um projeto acadêmico independente e não um website oficial do IFRN.
-Fotos dos projetos são contextuais: não são registros confirmados das ações de 2026.
-As fotografias externas e fontes tipográficas dependem de conexão com a internet.
-Para publicar, solicite autorização de uso das fotografias e verifique as regras da marca com o setor responsável do IFRN.
+OBSERVAÇÕES
+- As respostas da entrevista do Museu Nísia Floresta foram organizadas a partir do material fornecido pelo professor Emerson Wendlingger Dantas Sales.
+- As informações dos demais projetos que ainda dependem de retorno dos professores devem ser confirmadas antes da apresentação final.
+- Algumas fotografias atuais são contextuais e possuem créditos/links no próprio site; substitua-as por registros autorizados dos projetos quando forem enviados.
+- O website do Museu Nísia Floresta ainda não está público. As capturas enviadas foram usadas apenas como referência visual, não publicadas como fotografias do site.
